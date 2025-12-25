@@ -1,0 +1,42 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.002.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Whiteboard-master", "Whiteboard-master", "{D5F6CAAF-43D6-41F4-8C9A-236BE91F35A8}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Whiteboard", "Whiteboard-master\SignalR\Whiteboard.csproj", "{2F3089F2-E03F-48C9-BFA8-C1C110A7C11E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "__MACOSX", "__MACOSX", "{AF161006-DBB1-4814-9B06-68CE40C36353}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Whiteboard-master", "Whiteboard-master", "{83BB2A2B-5D4D-4F7B-A580-51A466ECDE60}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "._Whiteboard", "__MACOSX\Whiteboard-master\SignalR\._Whiteboard.csproj", "{5775DDBC-63F6-4D9B-B71A-62179EFDBB5D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2F3089F2-E03F-48C9-BFA8-C1C110A7C11E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F3089F2-E03F-48C9-BFA8-C1C110A7C11E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F3089F2-E03F-48C9-BFA8-C1C110A7C11E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F3089F2-E03F-48C9-BFA8-C1C110A7C11E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5775DDBC-63F6-4D9B-B71A-62179EFDBB5D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5775DDBC-63F6-4D9B-B71A-62179EFDBB5D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5775DDBC-63F6-4D9B-B71A-62179EFDBB5D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5775DDBC-63F6-4D9B-B71A-62179EFDBB5D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{2F3089F2-E03F-48C9-BFA8-C1C110A7C11E} = {D5F6CAAF-43D6-41F4-8C9A-236BE91F35A8}
+		{83BB2A2B-5D4D-4F7B-A580-51A466ECDE60} = {AF161006-DBB1-4814-9B06-68CE40C36353}
+		{5775DDBC-63F6-4D9B-B71A-62179EFDBB5D} = {83BB2A2B-5D4D-4F7B-A580-51A466ECDE60}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A995BC9A-93B5-4B82-B303-8FF152411C9E}
+	EndGlobalSection
+EndGlobal
